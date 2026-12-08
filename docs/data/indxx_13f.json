@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T08:50:55",
-  "updated_at_display": "04/12/2026 08:50",
+  "updated_at": "2026-12-08T16:44:20",
+  "updated_at_display": "08/12/2026 16:44",
   "source": "https://www.indxx.com/index/indxx-super-institutional-investors-13-f-index",
   "index_name": "Indxx Super Institutional Investors Holdings 13F Index",
   "returns_summary": {
-    "qtd": "-5.6%",
-    "ytd": "14.3%",
-    "1y": "15.24%",
-    "3y": "24.21%",
-    "since_base": "15.35%"
+    "qtd": "-8.66%",
+    "ytd": "10.6%",
+    "1y": "11.09%",
+    "3y": "22.33%",
+    "since_base": "14.65%"
   },
   "returns_table": {
     "headers": [
@@ -43,21 +43,21 @@
       {
         "label": "Returns²",
         "values": [
-          "-5.6%",
-          "14.3%",
-          "15.24%",
-          "24.21%",
-          "15.35%"
+          "-8.66%",
+          "10.6%",
+          "11.09%",
+          "22.33%",
+          "14.65%"
         ]
       },
       {
         "label": "Standard Deviation",
         "values": [
-          "27.64%",
-          "18.51%",
-          "17.97%",
-          "15.19%",
-          "15.05%"
+          "27.49%",
+          "18.59%",
+          "18.12%",
+          "15.25%",
+          "15.06%"
         ]
       }
     ]
@@ -65,235 +65,235 @@
   "holdings": [
     {
       "name": "ELI LILLY ORD",
-      "weight": "4.99%"
+      "weight": "5.30%"
     },
     {
       "name": "MASTERCARD CL A ORD",
-      "weight": "4.78%"
+      "weight": "5.00%"
     },
     {
       "name": "VISA CL A ORD",
-      "weight": "3.87%"
+      "weight": "4.03%"
     },
     {
       "name": "MICROSOFT ORD",
-      "weight": "3.69%"
+      "weight": "3.74%"
     },
     {
       "name": "ALPHABET CL A ORD",
-      "weight": "3.37%"
+      "weight": "3.44%"
     },
     {
       "name": "PALANTIR TECHNOLOGIES CL A ORD",
-      "weight": "3.29%"
+      "weight": "3.32%"
     },
     {
       "name": "HOME DEPOT ORD",
-      "weight": "2.81%"
+      "weight": "2.89%"
     },
     {
       "name": "AMAZON COM ORD",
-      "weight": "2.76%"
-    },
-    {
-      "name": "APPLE ORD",
-      "weight": "2.28%"
+      "weight": "2.81%"
     },
     {
       "name": "META PLATFORMS CL A ORD",
-      "weight": "2.22%"
+      "weight": "2.38%"
+    },
+    {
+      "name": "APPLE ORD",
+      "weight": "2.37%"
     },
     {
       "name": "COCA-COLA ORD",
-      "weight": "2.14%"
-    },
-    {
-      "name": "NVIDIA ORD",
-      "weight": "2.10%"
-    },
-    {
-      "name": "TESLA ORD",
-      "weight": "2.07%"
-    },
-    {
-      "name": "BLACKROCK ORD",
-      "weight": "2.00%"
+      "weight": "2.24%"
     },
     {
       "name": "ABBVIE ORD",
-      "weight": "1.97%"
+      "weight": "2.06%"
     },
     {
-      "name": "GE VERNOVA ORD",
-      "weight": "1.95%"
+      "name": "BLACKROCK ORD",
+      "weight": "2.02%"
     },
     {
       "name": "JPMORGAN CHASE ORD",
+      "weight": "1.91%"
+    },
+    {
+      "name": "NVIDIA ORD",
       "weight": "1.89%"
     },
     {
-      "name": "BROADCOM ORD",
-      "weight": "1.85%"
-    },
-    {
       "name": "BERKSHIRE HATHAWAY CL B ORD",
-      "weight": "1.80%"
-    },
-    {
-      "name": "NORFOLK SOUTHERN ORD",
-      "weight": "1.79%"
+      "weight": "1.86%"
     },
     {
       "name": "ExxonMobil Holdings Corporation",
-      "weight": "1.78%"
+      "weight": "1.85%"
     },
     {
-      "name": "LAM RESEARCH ORD",
-      "weight": "1.74%"
+      "name": "TESLA ORD",
+      "weight": "1.85%"
+    },
+    {
+      "name": "NORFOLK SOUTHERN ORD",
+      "weight": "1.83%"
     },
     {
       "name": "PROCTER & GAMBLE ORD",
-      "weight": "1.69%"
-    },
-    {
-      "name": "WALMART ORD",
-      "weight": "1.68%"
+      "weight": "1.76%"
     },
     {
       "name": "JOHNSON & JOHNSON ORD",
-      "weight": "1.68%"
+      "weight": "1.76%"
+    },
+    {
+      "name": "GE VERNOVA ORD",
+      "weight": "1.76%"
+    },
+    {
+      "name": "WALMART ORD",
+      "weight": "1.74%"
+    },
+    {
+      "name": "BROADCOM ORD",
+      "weight": "1.72%"
     },
     {
       "name": "LINDE ORD",
-      "weight": "1.68%"
+      "weight": "1.71%"
     },
     {
       "name": "PALO ALTO NETWORKS ORD",
-      "weight": "1.66%"
+      "weight": "1.69%"
     },
     {
-      "name": "MICRON TECHNOLOGY ORD",
-      "weight": "1.64%"
-    },
-    {
-      "name": "CoreWeave Inc Class A",
-      "weight": "1.62%"
-    },
-    {
-      "name": "ORACLE ORD",
-      "weight": "1.61%"
+      "name": "LAM RESEARCH ORD",
+      "weight": "1.63%"
     },
     {
       "name": "COSTCO WHOLESALE ORD",
-      "weight": "1.55%"
+      "weight": "1.61%"
     },
     {
       "name": "ASTRAZENECA ORD",
-      "weight": "1.52%"
+      "weight": "1.59%"
     },
     {
-      "name": "APPLIED MATERIAL ORD",
-      "weight": "1.48%"
+      "name": "MICRON TECHNOLOGY ORD",
+      "weight": "1.51%"
+    },
+    {
+      "name": "ORACLE ORD",
+      "weight": "1.47%"
     },
     {
       "name": "CATERPILLAR ORD",
-      "weight": "1.43%"
-    },
-    {
-      "name": "TAIWAN SEMICONDUCTOR MNFTG ADR 5 ORD",
       "weight": "1.40%"
     },
     {
+      "name": "APPLIED MATERIAL ORD",
+      "weight": "1.39%"
+    },
+    {
+      "name": "CoreWeave Inc Class A",
+      "weight": "1.39%"
+    },
+    {
       "name": "BOSTON SCIENTIFIC ORD",
-      "weight": "1.32%"
-    },
-    {
-      "name": "CROWDSTRIKE HOLDINGS CL A ORD",
-      "weight": "1.30%"
-    },
-    {
-      "name": "CAPITAL ONE FINANCIAL ORD",
-      "weight": "1.24%"
+      "weight": "1.37%"
     },
     {
       "name": "ABBOTT LABORATORIES ORD",
-      "weight": "1.23%"
+      "weight": "1.32%"
     },
     {
-      "name": "WESTERN DIGITAL ORD",
-      "weight": "1.17%"
+      "name": "TAIWAN SEMICONDUCTOR MNFTG ADR 5 ORD",
+      "weight": "1.31%"
+    },
+    {
+      "name": "CAPITAL ONE FINANCIAL ORD",
+      "weight": "1.27%"
+    },
+    {
+      "name": "CROWDSTRIKE HOLDINGS CL A ORD",
+      "weight": "1.22%"
     },
     {
       "name": "UNITEDHEALTH GRP ORD",
-      "weight": "1.16%"
+      "weight": "1.18%"
     },
     {
       "name": "BANK OF AMERICA ORD",
-      "weight": "1.16%"
-    },
-    {
-      "name": "EATON ORD",
-      "weight": "1.14%"
+      "weight": "1.17%"
     },
     {
       "name": "MERCK & CO ORD",
-      "weight": "1.13%"
-    },
-    {
-      "name": "SEAGATE TECHNOLOGY HOLDINGS ORD",
-      "weight": "1.09%"
-    },
-    {
-      "name": "BLOOM ENERGY CL A ORD",
-      "weight": "1.06%"
-    },
-    {
-      "name": "KLA ORD",
-      "weight": "1.04%"
+      "weight": "1.17%"
     },
     {
       "name": "GENERAL MOTORS ORD",
-      "weight": "1.03%"
+      "weight": "1.11%"
+    },
+    {
+      "name": "WESTERN DIGITAL ORD",
+      "weight": "1.10%"
+    },
+    {
+      "name": "EATON ORD",
+      "weight": "1.09%"
+    },
+    {
+      "name": "SEAGATE TECHNOLOGY HOLDINGS ORD",
+      "weight": "0.99%"
     },
     {
       "name": "AMPHENOL CL A ORD",
-      "weight": "1.03%"
+      "weight": "0.99%"
+    },
+    {
+      "name": "KLA ORD",
+      "weight": "0.98%"
+    },
+    {
+      "name": "BLOOM ENERGY CL A ORD",
+      "weight": "0.94%"
     },
     {
       "name": "Sandisk Corporation",
-      "weight": "1.01%"
+      "weight": "0.94%"
     },
     {
       "name": "GENERAL ELECTRIC ORD",
-      "weight": "0.83%"
-    },
-    {
-      "name": "HOWMET AEROSPACE ORD",
-      "weight": "0.78%"
+      "weight": "0.84%"
     },
     {
       "name": "CISCO SYSTEMS ORD",
-      "weight": "0.76%"
+      "weight": "0.80%"
+    },
+    {
+      "name": "HOWMET AEROSPACE ORD",
+      "weight": "0.79%"
     },
     {
       "name": "ADVANCED MICRO DEVICES ORD",
-      "weight": "0.75%"
+      "weight": "0.67%"
     },
     {
       "name": "SUPER MICRO COMPUTER ORD",
-      "weight": "0.68%"
+      "weight": "0.63%"
     },
     {
       "name": "DELL TECHNOLOGIES CL C ORD",
-      "weight": "0.55%"
+      "weight": "0.51%"
     },
     {
       "name": "MARVELL TECHNOLOGY ORD",
-      "weight": "0.44%"
+      "weight": "0.41%"
     },
     {
       "name": "INTEL ORD",
-      "weight": "0.33%"
+      "weight": "0.30%"
     }
   ],
   "holdings_count": 58,
