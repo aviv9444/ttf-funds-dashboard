@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T08:52:54",
-  "updated_at_display": "12/12/2026 08:52",
+  "updated_at": "2026-12-13T06:31:32",
+  "updated_at_display": "13/12/2026 06:31",
   "source": "https://www.indxx.com/index/indxx-super-institutional-investors-13-f-index",
   "index_name": "Indxx Super Institutional Investors Holdings 13F Index",
   "returns_summary": {
     "qtd": "-10.51%",
     "ytd": "8.35%",
     "1y": "9.14%",
-    "3y": "21.08%",
+    "3y": "20.56%",
     "since_base": "14.21%"
   },
   "returns_table": {
@@ -46,7 +46,7 @@
           "-10.51%",
           "8.35%",
           "9.14%",
-          "21.08%",
+          "20.56%",
           "14.21%"
         ]
       },
@@ -56,7 +56,7 @@
           "27.32%",
           "18.74%",
           "18.38%",
-          "15.34%",
+          "15.33%",
           "15.09%"
         ]
       }
