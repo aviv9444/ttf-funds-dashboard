@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13T06:31:32",
-  "updated_at_display": "13/12/2026 06:31",
+  "updated_at": "2026-12-15T06:31:45",
+  "updated_at_display": "15/12/2026 06:31",
   "source": "https://www.indxx.com/index/indxx-super-institutional-investors-13-f-index",
   "index_name": "Indxx Super Institutional Investors Holdings 13F Index",
   "returns_summary": {
-    "qtd": "-10.51%",
-    "ytd": "8.35%",
-    "1y": "9.14%",
-    "3y": "20.56%",
-    "since_base": "14.21%"
+    "qtd": "-11.42%",
+    "ytd": "7.25%",
+    "1y": "8.17%",
+    "3y": "19.93%",
+    "since_base": "13.98%"
   },
   "returns_table": {
     "headers": [
@@ -43,20 +43,20 @@
       {
         "label": "Returns²",
         "values": [
-          "-10.51%",
-          "8.35%",
-          "9.14%",
-          "20.56%",
-          "14.21%"
+          "-11.42%",
+          "7.25%",
+          "8.17%",
+          "19.93%",
+          "13.98%"
         ]
       },
       {
         "label": "Standard Deviation",
         "values": [
-          "27.32%",
-          "18.74%",
-          "18.38%",
-          "15.33%",
+          "27.12%",
+          "18.73%",
+          "18.41%",
+          "15.35%",
           "15.09%"
         ]
       }
@@ -65,43 +65,43 @@
   "holdings": [
     {
       "name": "Eli Lilly and Company",
-      "weight": "5.20%"
+      "weight": "5.21%"
     },
     {
       "name": "Mastercard Incorporated Class A",
-      "weight": "5.00%"
+      "weight": "5.02%"
     },
     {
       "name": "Visa Inc. Class A",
-      "weight": "4.07%"
+      "weight": "4.11%"
     },
     {
       "name": "Microsoft Corporation",
-      "weight": "3.66%"
+      "weight": "3.60%"
     },
     {
       "name": "Palantir Technologies Inc. Class A",
-      "weight": "3.44%"
+      "weight": "3.39%"
     },
     {
       "name": "Alphabet Inc. Class A",
-      "weight": "3.28%"
-    },
-    {
-      "name": "Home Depot Inc.",
-      "weight": "2.89%"
+      "weight": "3.29%"
     },
     {
       "name": "Amazon.com Inc.",
-      "weight": "2.84%"
+      "weight": "2.88%"
+    },
+    {
+      "name": "Home Depot Inc.",
+      "weight": "2.87%"
     },
     {
       "name": "Meta Platforms Inc Class A",
-      "weight": "2.56%"
+      "weight": "2.48%"
     },
     {
       "name": "Apple Inc.",
-      "weight": "2.35%"
+      "weight": "2.33%"
     },
     {
       "name": "Coca-Cola Company",
@@ -109,7 +109,7 @@
     },
     {
       "name": "AbbVie Inc.",
-      "weight": "2.12%"
+      "weight": "2.11%"
     },
     {
       "name": "Broadcom Inc.",
@@ -117,23 +117,23 @@
     },
     {
       "name": "BlackRock Inc.",
-      "weight": "1.98%"
+      "weight": "1.97%"
     },
     {
-      "name": "JPMorgan Chase & Co.",
-      "weight": "1.88%"
-    },
-    {
-      "name": "NVIDIA Corporation",
+      "name": "Tesla Inc.",
       "weight": "1.88%"
     },
     {
       "name": "Berkshire Hathaway Inc. Class B",
-      "weight": "1.85%"
+      "weight": "1.87%"
     },
     {
-      "name": "Tesla Inc.",
-      "weight": "1.79%"
+      "name": "JPMorgan Chase & Co.",
+      "weight": "1.84%"
+    },
+    {
+      "name": "NVIDIA Corporation",
+      "weight": "1.84%"
     },
     {
       "name": "Norfolk Southern Corporation",
@@ -145,6 +145,10 @@
     },
     {
       "name": "Procter & Gamble Company",
+      "weight": "1.78%"
+    },
+    {
+      "name": "Johnson & Johnson",
       "weight": "1.76%"
     },
     {
@@ -152,132 +156,128 @@
       "weight": "1.75%"
     },
     {
-      "name": "Johnson & Johnson",
-      "weight": "1.73%"
+      "name": "GE Vernova Inc.",
+      "weight": "1.74%"
     },
     {
       "name": "Micron Technology Inc.",
-      "weight": "1.72%"
+      "weight": "1.70%"
     },
     {
       "name": "Linde plc",
-      "weight": "1.69%"
-    },
-    {
-      "name": "GE Vernova Inc.",
-      "weight": "1.68%"
+      "weight": "1.70%"
     },
     {
       "name": "Palo Alto Networks Inc.",
-      "weight": "1.67%"
+      "weight": "1.65%"
     },
     {
       "name": "AstraZeneca PLC",
-      "weight": "1.60%"
+      "weight": "1.58%"
     },
     {
-      "name": "Lam Research Corporation",
-      "weight": "1.59%"
+      "name": "Oracle Corporation",
+      "weight": "1.58%"
     },
     {
       "name": "Costco Wholesale Corporation",
       "weight": "1.57%"
     },
     {
-      "name": "Oracle Corporation",
+      "name": "Lam Research Corporation",
       "weight": "1.54%"
     },
     {
-      "name": "Applied Materials Inc.",
-      "weight": "1.41%"
+      "name": "Boston Scientific Corporation",
+      "weight": "1.44%"
     },
     {
-      "name": "Boston Scientific Corporation",
-      "weight": "1.39%"
+      "name": "Applied Materials Inc.",
+      "weight": "1.36%"
     },
     {
       "name": "Caterpillar Inc.",
-      "weight": "1.34%"
+      "weight": "1.36%"
     },
     {
       "name": "Abbott Laboratories",
-      "weight": "1.32%"
+      "weight": "1.33%"
     },
     {
       "name": "Taiwan Semiconductor Manufacturing Co. Ltd. Sponsored ADR",
-      "weight": "1.30%"
+      "weight": "1.28%"
     },
     {
       "name": "CoreWeave Inc. Class A",
-      "weight": "1.27%"
+      "weight": "1.25%"
     },
     {
       "name": "Capital One Financial Corp",
       "weight": "1.24%"
     },
     {
-      "name": "CrowdStrike Holdings Inc. Class A",
-      "weight": "1.17%"
-    },
-    {
-      "name": "Bank of America Corp",
-      "weight": "1.17%"
+      "name": "Western Digital Corporation",
+      "weight": "1.19%"
     },
     {
       "name": "Merck & Co. Inc.",
+      "weight": "1.17%"
+    },
+    {
+      "name": "CrowdStrike Holdings Inc. Class A",
       "weight": "1.16%"
     },
     {
       "name": "UnitedHealth Group Incorporated",
+      "weight": "1.16%"
+    },
+    {
+      "name": "Bank of America Corp",
       "weight": "1.15%"
     },
     {
-      "name": "Western Digital Corporation",
-      "weight": "1.14%"
-    },
-    {
       "name": "General Motors Company",
-      "weight": "1.13%"
+      "weight": "1.12%"
     },
     {
       "name": "Eaton Corp. Plc",
       "weight": "1.08%"
     },
     {
-      "name": "KLA Corporation",
-      "weight": "1.01%"
-    },
-    {
       "name": "Seagate Technology Holdings PLC",
-      "weight": "1.01%"
+      "weight": "1.05%"
     },
     {
       "name": "Amphenol Corporation Class A",
-      "weight": "0.99%"
+      "weight": "0.97%"
+    },
+    {
+      "name": "KLA Corporation",
+      "weight": "0.97%"
     },
     {
       "name": "Sandisk Corporation",
-      "weight": "0.90%"
+      "weight": "0.92%"
     },
     {
       "name": "GE Aerospace",
-      "weight": "0.90%"
-    },
-    {
-      "name": "Bloom Energy Corporation Class A",
-      "weight": "0.87%"
+      "weight": "0.89%"
     },
     {
       "name": "Cisco Systems Inc.",
-      "weight": "0.87%"
+      "weight": "0.88%"
+    },
+    {
+      "name": "Bloom Energy Corporation Class A",
+      "weight": "0.88%"
     },
     {
       "name": "Howmet Aerospace Inc.",
-      "weight": "0.83%"
+      "weight": "0.85%"
     },
     {
       "name": "Advanced Micro Devices Inc.",
-      "weight": "0.67%"
+      "weight": "0.66%"
     },
     {
       "name": "Super Micro Computer Inc.",
@@ -289,11 +289,11 @@
     },
     {
       "name": "Marvell Technology Inc.",
-      "weight": "0.42%"
+      "weight": "0.43%"
     },
     {
       "name": "Intel Corporation",
-      "weight": "0.30%"
+      "weight": "0.29%"
     }
   ],
   "holdings_count": 58,
